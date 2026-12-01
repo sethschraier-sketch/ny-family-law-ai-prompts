@@ -1,0 +1,8 @@
+This skill is a modified version of prompter v1.4.0
+Copyright Terry Nyberg, Coffee & Code LLC
+https://github.com/Terryc21/prompter
+Licensed under the Apache License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0).
+
+Modifications by Seth D. Schraier (2026): removed Claude Code CLAUDE.md modes,
+added multiple-choice approval, added NY family law rewrite patterns.
+This folder remains under the Apache License 2.0, not the repository's main license.
