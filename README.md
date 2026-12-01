@@ -10,6 +10,7 @@ Maintained by Seth D. Schraier, Esq. (Law Office of Seth D. Schraier, P.C.). Eac
 
 | Skill | What it does |
 |---|---|
+| [acp-18b-voucher](skills/acp-18b-voucher/SKILL.md) | Build, check, amend and submit 18-B vouchers in ACP Cases without saving edits onto the wrong record |
 | [afc-voucher-submission](skills/afc-voucher-submission/SKILL.md) | Enter, submit and print AFC vouchers in the UCS lawguardian system without the popups freezing your browser |
 | [ny-client-affirmation-drafter](skills/ny-client-affirmation-drafter/SKILL.md) | Client affirmation for an OSC or motion, or a family offense petition narrative, one fact per paragraph |
 | [ny-family-cite-check](skills/ny-family-cite-check/SKILL.md) | Verify every case, quote and statute in a draft before you file it |

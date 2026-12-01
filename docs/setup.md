@@ -10,7 +10,7 @@ Skills still work without these; Claude will just ask you to paste or upload wha
 | Gmail / Outlook | most drafting skills | Pulls recent emails on the matter; creates drafts (never sends) |
 | Google Drive | most drafting skills | Finds orders, disclosures and prior drafts |
 | Google Calendar | ny-post-court-client-update | Adds court dates and deadlines with reminders |
-| Claude in Chrome | afc-voucher-submission | Works in the lawguardian site in your own logged-in browser |
+| Claude in Chrome | afc-voucher-submission, acp-18b-voucher | Works in the lawguardian site in your own logged-in browser |
 
 In the Claude app, connectors are added under Settings, then Connectors.
 
