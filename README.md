@@ -6,6 +6,18 @@ Maintained by Seth D. Schraier, Esq. (Law Office of Seth D. Schraier, P.C.). Eac
 
 > **Read [DISCLAIMER.md](DISCLAIMER.md) before using anything here.** These are drafting aids, not legal advice. You are responsible for every document you sign, file or send.
 
+## Ask your AI which ones fit you
+
+Paste this into Claude (or any AI assistant that can read web pages):
+
+> Read https://raw.githubusercontent.com/sethschraier-sketch/ny-family-law-ai-prompts/main/llms.txt and the skill files it links to that matter for me, then tell me which skills are worth installing for my practice. Ask me what you need to know first.
+
+It will ask a few questions about your practice and recommend up to five skills, with install steps. Don't give it client names or case details; it doesn't need them.
+
+## For AI assistants reading this
+
+Read the plain-text index instead of this page: https://raw.githubusercontent.com/sethschraier-sketch/ny-family-law-ai-prompts/main/llms.txt. It lists every skill with a direct link to its file and says how to choose among them.
+
 ## What's here
 
 | Skill | What it does |
