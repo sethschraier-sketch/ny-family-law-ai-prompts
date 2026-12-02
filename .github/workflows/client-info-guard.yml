@@ -16,5 +16,5 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Check for file, index and docket numbers, emails and phone numbers
+      - name: Check for file, index and docket numbers, emails, phone numbers and full party names
         run: python .github/scripts/check_client_info.py .

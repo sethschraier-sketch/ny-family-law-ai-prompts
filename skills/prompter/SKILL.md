@@ -61,7 +61,7 @@ Track the mode from the most recent `**Prompter:**` or `**Rewritten prompt:**` l
 - **Split stacked questions** into a numbered list so none gets dropped.
 
 **Law practice**
-- **Name the matter.** "The Smith case" or "that client" becomes the case name and court, plus the file or index number if memory has it. If more than one matter fits, ask with multiple choice. Don't guess.
+- **Name the matter.** "The J.S. case" or "that client" becomes the case name and court, plus the file or index number if memory has it. If more than one matter fits, ask with multiple choice. Don't guess.
 - **Name the document and venue.** For example, OSC versus motion, Family Court versus Supreme Court, and the county. These decide caption, format, and how it gets filed.
 - **Name the output form.** An email draft pasted in the chat, a Gmail draft, a Docs artifact, a .docx, or separate signed-ready PDFs for NYSCEF.
 - **Add the obvious guardrails.** Draft only, don't send. Don't file. Leave signature blocks unsigned for him to sign. Don't contact the client or opposing counsel.
@@ -70,9 +70,9 @@ Track the mode from the most recent `**Prompter:**` or `**Rewritten prompt:**` l
 
 ## Example
 
-Original: `draft somthing to opposing counsel on the smith case about the adjournment`
+Original: `draft somthing to opposing counsel on the js case about the adjournment`
 
-> **Rewritten prompt:** Draft an email to opposing counsel in Matter of Jones v. Smith (Kings County Family Court, File [number]) asking whether they consent to adjourning the next court date. Paste the exact text here and don't send it. If the current court date isn't in my calendar or email, ask me for it.
+> **Rewritten prompt:** Draft an email to opposing counsel in Matter of A.J. v. J.S. (Kings County Family Court, File [number]) asking whether they consent to adjourning the next court date. Paste the exact text here and don't send it. If the current court date isn't in my calendar or email, ask me for it.
 
 - Fixed the typo and named the matter and court
 - Set the output to text pasted in the chat, with no sending

@@ -4,10 +4,11 @@ Suggestions from other New York family law attorneys are welcome.
 
 ## Ground rules
 
-1. **No client information, ever.** No names, initials tied to a case, file or index numbers, dates of real events, or details someone could connect to a real matter. Use placeholders like `[CLIENT]` or `Matter of A v. B`.
-2. **Draft only.** A prompt must never tell the AI to send, file, sign or submit without the attorney's explicit approval.
-3. **Law first.** Prompts should only produce positions the law supports, and should send every citation through `ny-family-cite-check`.
-4. **Plain language.** Write instructions the way you'd explain the task to a sharp new associate.
+1. **No client information, ever.** No names, initials tied to a case, file or index numbers, dates of real events, or details someone could connect to a real matter. Use placeholders like `[CLIENT]`.
+2. **Initials only for people.** Every party, child and witness appears as initials (e.g. `Matter of A.B. v. C.D.`, "the witness, E.F."), the way public Family Court decisions identify them. The one exception is a reported case citation, which stays exactly as the official reporter prints it so the cite check can verify it.
+3. **Draft only.** A prompt must never tell the AI to send, file, sign or submit without the attorney's explicit approval.
+4. **Law first.** Prompts should only produce positions the law supports, and should send every citation through `ny-family-cite-check`.
+5. **Plain language.** Write instructions the way you'd explain the task to a sharp new associate.
 
 ## How to suggest a change
 
