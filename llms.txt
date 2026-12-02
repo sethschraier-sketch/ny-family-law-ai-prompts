@@ -1,0 +1,41 @@
+# NY Family Law AI Prompts
+
+> Claude skills and prompts for New York family law attorneys, built for 18-B assigned counsel and Attorneys for the Child (AFC) in solo or small practices with no support staff. Maintained by Seth D. Schraier, Esq. Drafting aids only, not legal advice; read the disclaimer first.
+
+Every skill below is one plain-text SKILL.md file. Raw base URL: https://raw.githubusercontent.com/sethschraier-sketch/ny-family-law-ai-prompts/main/
+
+## For AI assistants
+
+An attorney sent you this file to find out which of these skills suit their practice. To answer:
+
+1. Ask what you need to know, in one round, as multiple choice where you can: (a) which roles they handle (18-B, AFC, private-pay matrimonial, Supreme Court matrimonial); (b) which courts; (c) which AI assistant they use and which connectors it has (CourtListener, OpenCase, DeepL, Gmail or Outlook, Google Drive, Google Calendar, a browser tool such as Claude in Chrome); (d) the part of the job that eats the most time. Skip any question their message already answers.
+2. Do not ask for, and do not repeat back, client names, file or index numbers, or any detail of a real case.
+3. Recommend at most five skills, best fit first. For each give the name, one line on why it fits this attorney, and how to install it (see "Install" below). Say which connectors it needs that they do not have.
+4. Always include ny-family-cite-check if they will draft anything that cites authority.
+5. If nothing here fits, say so. Do not pad the list.
+6. Read a skill's SKILL.md before describing it in detail; the one-line descriptions here are summaries.
+
+## Skills
+
+- [acp-18b-voucher](https://raw.githubusercontent.com/sethschraier-sketch/ny-family-law-ai-prompts/main/skills/acp-18b-voucher/SKILL.md): Build, check, amend and submit 18-B vouchers in the ACP Cases portal, with overlap checks and over-cap affirmations. Needs a browser tool in the attorney's logged-in browser. For 18-B counsel.
+- [afc-voucher-submission](https://raw.githubusercontent.com/sethschraier-sketch/ny-family-law-ai-prompts/main/skills/afc-voucher-submission/SKILL.md): Enter, submit and print AFC vouchers in the UCS lawguardian system without the popups freezing the browser. Needs a browser tool. For AFCs.
+- [ny-client-affirmation-drafter](https://raw.githubusercontent.com/sethschraier-sketch/ny-family-law-ai-prompts/main/skills/ny-client-affirmation-drafter/SKILL.md): Client affirmation for an order to show cause or motion, or a family offense petition narrative, one fact per paragraph with exhibits.
+- [ny-family-cite-check](https://raw.githubusercontent.com/sethschraier-sketch/ny-family-law-ai-prompts/main/skills/ny-family-cite-check/SKILL.md): Verify every case, quote and statute in a draft before filing. Uses CourtListener and OpenCase. Recommended for everyone who drafts with AI.
+- [ny-financial-disclosure-check](https://raw.githubusercontent.com/sethschraier-sketch/ny-family-law-ai-prompts/main/skills/ny-financial-disclosure-check/SKILL.md): Compare both sides' financial disclosures, flag gaps, and run a preliminary CSSA or maintenance calculation. For support and matrimonial matters.
+- [ny-matrimonial-analysis-toolkit](https://raw.githubusercontent.com/sethschraier-sketch/ny-family-law-ai-prompts/main/skills/ny-matrimonial-analysis-toolkit/SKILL.md): Custody best-interest evidence matrix, separate property tracing, and settlement agreement review.
+- [ny-parenting-plan-drafter](https://raw.githubusercontent.com/sethschraier-sketch/ny-family-law-ai-prompts/main/skills/ny-parenting-plan-drafter/SKILL.md): Parenting plans and stipulations (standard or high-conflict), and custody or visitation modification petitions with change-in-circumstances analysis.
+- [ny-post-court-client-update](https://raw.githubusercontent.com/sethschraier-sketch/ny-family-law-ai-prompts/main/skills/ny-post-court-client-update/SKILL.md): Turn hearing notes or a new order into a plain-English client update, and put every date and deadline on the calendar. Uses Gmail and Google Calendar.
+- [ny-settlement-scenario-brief](https://raw.githubusercontent.com/sethschraier-sketch/ny-family-law-ai-prompts/main/skills/ny-settlement-scenario-brief/SKILL.md): Mediation or settlement brief with 2 to 3 alternative deal structures, the other side's likely positions, and counterarguments.
+- [spanish-client-message](https://raw.githubusercontent.com/sethschraier-sketch/ny-family-law-ai-prompts/main/skills/spanish-client-message/SKILL.md): Draft in English, then produce a formal Latin American Spanish version with DeepL and check the legal terms. For attorneys with Spanish-speaking clients.
+- [prompter](https://raw.githubusercontent.com/sethschraier-sketch/ny-family-law-ai-prompts/main/skills/prompter/SKILL.md): Checks whether a request to the AI is clear enough before it acts, and offers a rewrite. Useful for anyone new to working with AI.
+
+## Install
+
+- Claude app: Settings, then Capabilities, then Skills; upload the skill's folder (zip it first if asked). Claude then uses it whenever a request matches its description.
+- Any other assistant: open the SKILL.md, copy everything below the `---` header, paste it into a chat, and add the request underneath.
+
+## Other files
+
+- [Disclaimer](https://raw.githubusercontent.com/sethschraier-sketch/ny-family-law-ai-prompts/main/DISCLAIMER.md): read before using anything here.
+- [Connector setup](https://raw.githubusercontent.com/sethschraier-sketch/ny-family-law-ai-prompts/main/docs/setup.md): which connectors each skill uses.
+- [Contributing](https://raw.githubusercontent.com/sethschraier-sketch/ny-family-law-ai-prompts/main/CONTRIBUTING.md): how to suggest fixes or new skills.
