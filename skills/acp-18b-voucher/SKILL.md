@@ -14,8 +14,9 @@ Requires a browser tool working in the attorney's own logged-in browser (e.g. Cl
 
 ## 2. Entry rules
 - Every line item needs a date, start time and end time.
-- In-court time falls within court hours (Monday to Friday, 9 AM to 1 PM and 2 PM to 4:30 PM). If an appearance can't be placed there without overlapping other billed time, flag it for the attorney rather than placing it outside court hours.
-- Descriptions should be specific and tell the reviewer what was done and why ("reviewed petition and prior order to prepare for 12/3 conference"). Generic "file management," bare "review file," or routine notice entries draw scrutiny.
+- In-court time falls within court hours (Monday to Friday, 9 AM to 1 PM and 2 PM to 4:30 PM). If it overlaps time on prior submitted or paid vouchers, move it to the next court-hours window that day, even if that bills less. If it can't be placed there without overlapping, flag it for the attorney rather than placing it outside court hours.
+- Non-court case work done during a court appearance goes in the first window that day with no court appearance (e.g. 1 to 2:30 PM), with start and end times.
+- Descriptions should be sparse but specific, telling the reviewer what was done and why ("reviewed petition and prior order to prepare for 12/3 conference"). File management that reminds clients of next-day court is described by how it was done (e.g. running their files in [YOUR CASE MANAGEMENT SYSTEM]). Generic "file management," bare "review file," or routine notice entries draw scrutiny.
 
 ## 3. Working in the portal (Salesforce)
 - Before saving any edit, check that the record number and client name on the page are the ones you meant to change. Never open a record from a missing or empty link (a blank ID can reload the current record and save edits onto the wrong one).
@@ -30,4 +31,7 @@ Requires a browser tool working in the attorney's own logged-in browser (e.g. Cl
 - Once submitted, the voucher and its line items are locked ("This record is locked"). To amend, the attorney asks ACP to return it to Assigned status first. Draft that request; don't send it.
 
 ## 6. Printing
-- Save the voucher as a plain PDF. Never add the attorney's signature or /s/. The attorney signs.
+- Save the voucher as a plain PDF with no signature boxes or form fields. Never add the attorney's signature or /s/. The attorney adds their own signature image and types the date.
+
+## 7. When done
+- Close any browser tabs opened for this work.
